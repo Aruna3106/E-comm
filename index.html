@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PocketMart - unique as unicorns</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">PocketMart</div>
+
+    <nav>
+        <a href="#">MEN</a>
+        <a href="#">WOMEN</a>
+        <a href="#">KIDS</a>
+        <a href="#">BEAUTY</a>
+        <a href="#">HOME</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" id="searchInput"
+        placeholder="Search for products">
+    </div>
+
+    <div class="icons">
+        <div><i class="fa-regular fa-user"></i></div>
+
+        <div class="wishlist-box">
+            <i class="fa-regular fa-heart"></i>
+            <span id="wishCount">0</span>
+        </div>
+
+        <div class="cart-box">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cartCount">0</span>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay">
+        <h1>Fashion Carnival</h1>
+        <p>Up To 70% OFF</p>
+        <button>SHOP NOW</button>
+    </div>
+</section>
+
+<!-- CATEGORY -->
+<section class="categories">
+
+    <div class="cat">Men</div>
+    <div class="cat">Women</div>
+    <div class="cat">Kids</div>
+    <div class="cat">Beauty</div>
+    <div class="cat">Footwear</div>
+    <div class="cat">Accessories</div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+    <h2>Trending Products</h2>
+
+    <div class="product-grid" id="productGrid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600">
+            <h3>Men T-Shirt</h3>
+            <p>₹799</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600">
+            <h3>Women Dress</h3>
+            <p>₹1499</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+            <h3>Nike Shoes</h3>
+            <p>₹2999</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+            <h3>Smart Watch</h3>
+            <p>₹4999</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600">
+            <h3>Headphones</h3>
+            <p>₹1999</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600">
+            <h3>Smartphone</h3>
+            <p>₹24999</p>
+
+            <div class="btns">
+                <button onclick="addCart()">Add To Cart</button>
+                <button onclick="addWish()">❤</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>SLAY GUYS</h3>
+    <p>Fashion & Lifestyle Shopping</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
